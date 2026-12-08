@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { Cloud, Code2, Cpu, Database, Layers } from "lucide-react";
+import { Activity, Code2, Cpu, Database, Server } from "lucide-react";
 import { portfolioData, SkillCategory } from "@/data/portfolio";
 
 interface SkillsSectionProps {
@@ -12,16 +12,16 @@ interface SkillsSectionProps {
 const categories: Array<"All" | SkillCategory> = [
   "All",
   "Languages",
-  "Frontend",
-  "Backend",
-  "Cloud & DevOps",
+  "Backend & APIs",
+  "Data & Streaming",
+  "Cloud & Observability",
 ];
 
 const categoryIcons: Record<SkillCategory, React.ReactNode> = {
   Languages: <Code2 className="h-4 w-4 text-accent" />,
-  Frontend: <Layers className="h-4 w-4 text-accent" />,
-  Backend: <Database className="h-4 w-4 text-accent" />,
-  "Cloud & DevOps": <Cloud className="h-4 w-4 text-accent" />,
+  "Backend & APIs": <Server className="h-4 w-4 text-accent" />,
+  "Data & Streaming": <Database className="h-4 w-4 text-accent" />,
+  "Cloud & Observability": <Activity className="h-4 w-4 text-accent" />,
 };
 
 const levelStyles = {
@@ -55,7 +55,7 @@ export function SkillsSection({
             <span>Skills & Tech Stack</span>
           </div>
           <h2 className="mt-2 text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
-            Engineering toolkit across the stack
+            Backend, distributed systems &amp; cloud toolkit
           </h2>
           <p className="mt-2 max-w-xl text-sm text-muted">
             Filter by layer or click any technology to highlight projects built

@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { ArrowUpRight, Check, Copy, Mail, Send } from "lucide-react";
+import { ArrowUpRight, Check, Copy, Mail, Phone, Send } from "lucide-react";
 import { portfolioData } from "@/data/portfolio";
 
 export function ContactSection() {
@@ -43,8 +43,9 @@ export function ContactSection() {
             Let&apos;s build something solid
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-muted">
-            Interested in working together or chatting about engineering roles,
-            architecture, or developer tools? Drop a note or reach out directly.
+            Interested in working together or chatting about Java backend
+            engineering, microservices, or distributed systems? Drop a note or
+            reach out directly.
           </p>
 
           <div className="mt-6 space-y-3">
@@ -74,34 +75,58 @@ export function ContactSection() {
               </span>
             </button>
 
+            {profile.phone && (
+              <a
+                href={`tel:${profile.phone}`}
+                className="flex w-full items-center justify-between rounded-xl border border-border bg-surface px-4 py-3 text-left transition-colors hover:border-foreground/25"
+              >
+                <div>
+                  <div className="font-mono text-[11px] text-muted">Phone</div>
+                  <div className="text-sm font-medium text-foreground">
+                    {profile.phone}
+                  </div>
+                </div>
+                <span className="inline-flex items-center gap-1.5 font-mono text-xs text-accent">
+                  <Phone className="h-3.5 w-3.5" />
+                  Call
+                </span>
+              </a>
+            )}
+
             <div className="flex flex-wrap gap-2 pt-1">
-              <a
-                href={profile.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-surface px-3.5 py-2 text-xs font-medium text-foreground transition-colors hover:border-foreground/25"
-              >
-                GitHub
-                <ArrowUpRight className="h-3.5 w-3.5 text-muted" />
-              </a>
-              <a
-                href={profile.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-surface px-3.5 py-2 text-xs font-medium text-foreground transition-colors hover:border-foreground/25"
-              >
-                LinkedIn
-                <ArrowUpRight className="h-3.5 w-3.5 text-muted" />
-              </a>
-              <a
-                href={profile.x}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-surface px-3.5 py-2 text-xs font-medium text-foreground transition-colors hover:border-foreground/25"
-              >
-                X / Twitter
-                <ArrowUpRight className="h-3.5 w-3.5 text-muted" />
-              </a>
+              {profile.github && (
+                <a
+                  href={profile.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-surface px-3.5 py-2 text-xs font-medium text-foreground transition-colors hover:border-foreground/25"
+                >
+                  GitHub
+                  <ArrowUpRight className="h-3.5 w-3.5 text-muted" />
+                </a>
+              )}
+              {profile.linkedin && (
+                <a
+                  href={profile.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-surface px-3.5 py-2 text-xs font-medium text-foreground transition-colors hover:border-foreground/25"
+                >
+                  LinkedIn
+                  <ArrowUpRight className="h-3.5 w-3.5 text-muted" />
+                </a>
+              )}
+              {profile.x && (
+                <a
+                  href={profile.x}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-surface px-3.5 py-2 text-xs font-medium text-foreground transition-colors hover:border-foreground/25"
+                >
+                  X / Twitter
+                  <ArrowUpRight className="h-3.5 w-3.5 text-muted" />
+                </a>
+              )}
             </div>
           </div>
         </div>

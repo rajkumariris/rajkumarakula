@@ -45,8 +45,8 @@ export function ProjectsSection({
             Featured engineering projects
           </h2>
           <p className="mt-2 max-w-xl text-sm text-muted">
-            Production systems, developer tools, and UI primitives built with
-            reliability and measurable latency in mind.
+            Distributed microservices, low-latency APIs, and event-driven
+            backend systems built for scale and reliability.
           </p>
         </div>
 
@@ -77,10 +77,14 @@ export function ProjectsSection({
         </div>
       ) : (
         <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2">
-          {filteredProjects.map((project) => (
+          {filteredProjects.map((project, index) => (
             <article
               key={project.id}
-              className="group flex flex-col justify-between rounded-xl border border-border bg-surface p-6 transition-colors hover:border-foreground/25"
+              className={`group flex flex-col justify-between rounded-xl border border-border bg-surface p-6 transition-colors hover:border-foreground/25 ${
+                !selectedSkill && filteredProjects.length === 3 && index === 0
+                  ? "md:col-span-2"
+                  : ""
+              }`}
             >
               <div>
                 <div className="flex items-center justify-between font-mono text-xs text-muted">
@@ -171,7 +175,7 @@ export function ProjectsSection({
           aria-labelledby="project-modal-title"
         >
           <div
-            className="w-full max-w-lg rounded-2xl border border-border bg-surface p-6 shadow-xl"
+            className="max-h-[85vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-border bg-surface p-6 shadow-xl"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-start justify-between gap-4">

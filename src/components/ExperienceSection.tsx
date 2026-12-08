@@ -1,5 +1,5 @@
 import React from "react";
-import { Briefcase } from "lucide-react";
+import { Award, Briefcase } from "lucide-react";
 import { portfolioData } from "@/data/portfolio";
 
 export function ExperienceSection() {
@@ -65,6 +65,29 @@ export function ExperienceSection() {
           </div>
         ))}
       </div>
+
+      {portfolioData.achievements.length > 0 && (
+        <div className="mt-10 rounded-xl border border-border bg-surface p-6">
+          <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-accent">
+            <Award className="h-3.5 w-3.5" />
+            <span>Achievements</span>
+          </div>
+          <ul className="mt-3 space-y-2">
+            {portfolioData.achievements.map((item) => (
+              <li
+                key={item.title}
+                className="flex items-start gap-2.5 text-sm text-foreground"
+              >
+                <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-accent" />
+                <span>
+                  <strong className="font-medium">{item.title}:</strong>{" "}
+                  <span className="text-muted">{item.detail}</span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
     </section>
   );
 }

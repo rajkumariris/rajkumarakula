@@ -1,8 +1,8 @@
 export type SkillCategory =
   | "Languages"
-  | "Frontend"
-  | "Backend"
-  | "Cloud & DevOps";
+  | "Backend & APIs"
+  | "Data & Streaming"
+  | "Cloud & Observability";
 
 export interface SkillItem {
   name: string;
@@ -43,277 +43,350 @@ export interface ExperienceItem {
 
 export const portfolioData = {
   profile: {
-    name: "Alex Mercer",
-    handle: "alexmercer.dev",
+    name: "Rajkumar Akula",
+    handle: "rajkumarakula.dev",
     role: "Software Engineer",
-    headline: "Building fast, resilient web software and developer tools.",
-    bio: "I design and ship full-stack TypeScript applications, distributed backend services, and minimal interfaces that stay fast under real-world load.",
-    location: "San Francisco, CA",
-    availability: "Open to Software Engineering roles",
-    email: "alex@alexmercer.dev",
-    github: "https://github.com",
-    linkedin: "https://linkedin.com",
-    x: "https://x.com",
+    headline: "Building scalable Java microservices and event-driven backend systems.",
+    bio: "Software Engineer at Unvired specializing in Java 17, Spring Boot, Apache Kafka, PostgreSQL, Redis, and cloud-native distributed systems on AWS and Kubernetes.",
+    location: "Bangalore, India",
+    availability: "Software Engineer @ Unvired · Open to opportunities",
+    email: "rajkumaromega1998@gmail.com",
+    phone: "+91-7013461307",
+    github: "https://github.com/rajkumariris",
+    linkedin: "",
+    x: "",
     resumeUrl: "#contact",
     metrics: [
-      { label: "Years Experience", value: "5+" },
-      { label: "Production Systems", value: "18" },
-      { label: "Primary Focus", value: "Full-Stack & Systems" },
+      { label: "Current Role", value: "SDE @ Unvired" },
+      { label: "Core Stack", value: "Java 17 & Spring Boot" },
+      { label: "Specialties", value: "Microservices & Kafka" },
     ],
   },
 
   skillGroups: [
     {
       category: "Languages",
-      tagline: "Strongly typed foundations",
+      tagline: "Core programming & query languages",
       description:
-        "Writing predictable, maintainable code across web runtimes, APIs, and CLI tooling.",
+        "Writing clean, object-oriented backend services, optimized SQL queries, and ML/automation scripts.",
     },
     {
-      category: "Frontend",
-      tagline: "Accessible, responsive UI",
+      category: "Backend & APIs",
+      tagline: "Spring ecosystem & security",
       description:
-        "Component architectures with crisp typography, zero-jank interactions, and SSR.",
+        "RESTful MVC services, Spring Security with JWT/OAuth2, JPA/Hibernate persistence, and automated testing.",
     },
     {
-      category: "Backend",
-      tagline: "APIs, data & reliability",
+      category: "Data & Streaming",
+      tagline: "Databases, caching & event buses",
       description:
-        "Low-latency HTTP services, relational modeling, caching, and background workers.",
+        "Transactional integrity, optimistic locking, Redis low-latency caching, Elasticsearch, and Kafka pipelines.",
     },
     {
-      category: "Cloud & DevOps",
-      tagline: "Shipping & observability",
+      category: "Cloud & Observability",
+      tagline: "Containers, AWS & telemetry",
       description:
-        "Containerized deployments, CI/CD pipelines, edge caching, and telemetry.",
+        "Docker, Kubernetes HPA autoscaling, AWS deployments, Prometheus/Grafana metrics, and OpenTelemetry tracing.",
     },
   ] satisfies SkillGroup[],
 
   skills: [
     {
-      name: "TypeScript",
+      name: "Java",
       category: "Languages",
       level: "Core",
-      experience: "5 yrs",
-      summary: "End-to-end type safety across Next.js apps, Node services, and SDKs.",
-    },
-    {
-      name: "Python",
-      category: "Languages",
-      level: "Proficient",
-      experience: "4 yrs",
-      summary: "Data pipelines, automation scripts, and FastAPI microservices.",
-    },
-    {
-      name: "Go",
-      category: "Languages",
-      level: "Proficient",
-      experience: "2 yrs",
-      summary: "Concurrent network services, CLIs, and lightweight workers.",
+      experience: "Production",
+      summary:
+        "Java 17 backend services, SOLID design patterns, concurrency, and JVM tuning.",
     },
     {
       name: "SQL",
       category: "Languages",
       level: "Core",
-      experience: "5 yrs",
-      summary: "Schema design, query tuning, indexing, and transactional integrity.",
+      experience: "Production",
+      summary:
+        "Relational schema design, query execution plan analysis, indexing, and transactions.",
     },
     {
-      name: "React",
-      category: "Frontend",
-      level: "Core",
-      experience: "5 yrs",
-      summary: "Server/Client component composition, hooks, and state architecture.",
-    },
-    {
-      name: "Next.js",
-      category: "Frontend",
-      level: "Core",
-      experience: "4 yrs",
-      summary: "App Router, streaming SSR, caching strategies, and edge middleware.",
-    },
-    {
-      name: "Tailwind CSS",
-      category: "Frontend",
-      level: "Core",
-      experience: "4 yrs",
-      summary: "Design tokens, responsive layouts, and accessible dark/light theming.",
-    },
-    {
-      name: "Playwright",
-      category: "Frontend",
+      name: "Python",
+      category: "Languages",
       level: "Proficient",
-      experience: "3 yrs",
-      summary: "End-to-end browser verification and visual regression testing.",
+      experience: "Projects",
+      summary:
+        "Content-based recommendation engines using scikit-learn, TF-IDF, and cosine similarity.",
     },
     {
-      name: "Node.js",
-      category: "Backend",
+      name: "JavaScript",
+      category: "Languages",
+      level: "Familiar",
+      experience: "Toolkit",
+      summary:
+        "Scripting, web fundamentals, and k6 load-testing scripts for backend API benchmarking.",
+    },
+    {
+      name: "Spring Boot",
+      category: "Backend & APIs",
       level: "Core",
-      experience: "5 yrs",
-      summary: "REST/GraphQL APIs, event streams, and worker queues.",
+      experience: "Production",
+      summary:
+        "Microservices, MVC REST APIs, centralized exception handling, validation, and Actuator.",
+    },
+    {
+      name: "Spring Security",
+      category: "Backend & APIs",
+      level: "Core",
+      experience: "Production",
+      summary:
+        "Authentication, JWT, OAuth 2.0, BCrypt password hashing, and role-based access control.",
+    },
+    {
+      name: "JPA / Hibernate",
+      category: "Backend & APIs",
+      level: "Core",
+      experience: "Production",
+      summary:
+        "Entity mappings, relationships, pagination, sorting, and optimistic locking.",
+    },
+    {
+      name: "REST APIs",
+      category: "Backend & APIs",
+      level: "Core",
+      experience: "Production",
+      summary:
+        "Contract-first API workflows, Swagger documentation, Bucket4j rate limiting, and Postman testing.",
+    },
+    {
+      name: "JUnit & Mockito",
+      category: "Backend & APIs",
+      level: "Proficient",
+      experience: "Production",
+      summary:
+        "Unit and integration test suites covering business logic, validations, and error flows.",
+    },
+    {
+      name: "Apache Kafka",
+      category: "Data & Streaming",
+      level: "Core",
+      experience: "Production",
+      summary:
+        "Asynchronous event-driven pipelines, consumer groups, retries, and Dead Letter Topics.",
     },
     {
       name: "PostgreSQL",
-      category: "Backend",
+      category: "Data & Streaming",
       level: "Core",
-      experience: "5 yrs",
-      summary: "Multi-tenant schemas, CTEs, partial indexes, and migrations.",
+      experience: "Production",
+      summary:
+        "Transactional persistence, HikariCP connection pool tuning, and query optimization.",
     },
     {
       name: "Redis",
-      category: "Backend",
-      level: "Proficient",
-      experience: "3 yrs",
-      summary: "Rate limiting, distributed locks, pub/sub, and response caching.",
+      category: "Data & Streaming",
+      level: "Core",
+      experience: "Production",
+      summary:
+        "High-hit-ratio response and reference-data caching cutting API latency down to milliseconds.",
     },
     {
-      name: "GraphQL / tRPC",
-      category: "Backend",
+      name: "Elasticsearch",
+      category: "Data & Streaming",
       level: "Proficient",
-      experience: "3 yrs",
-      summary: "Contract-first APIs with schema validation and generated clients.",
+      experience: "Projects",
+      summary:
+        "Full-text search, custom/edge-ngram analyzers, completion suggestions, and filter caching.",
+    },
+    {
+      name: "MySQL",
+      category: "Data & Streaming",
+      level: "Proficient",
+      experience: "Projects",
+      summary:
+        "Relational modeling and transactional backend persistence for financial and web services.",
+    },
+    {
+      name: "MongoDB",
+      category: "Data & Streaming",
+      level: "Familiar",
+      experience: "Projects",
+      summary:
+        "Document storage for volatile currency conversion rates and cached financial payloads.",
     },
     {
       name: "Docker",
-      category: "Cloud & DevOps",
-      level: "Proficient",
-      experience: "4 yrs",
-      summary: "Multi-stage container builds and local compose environments.",
+      category: "Cloud & Observability",
+      level: "Core",
+      experience: "Production",
+      summary:
+        "Containerized Spring Boot microservices, multi-node Nginx edge simulations, and local parity.",
     },
     {
       name: "AWS",
-      category: "Cloud & DevOps",
+      category: "Cloud & Observability",
       level: "Proficient",
-      experience: "3 yrs",
-      summary: "ECS, S3, CloudFront, RDS, and IAM least-privilege setups.",
+      experience: "Production",
+      summary:
+        "Production deployments, SQL/RDS connectivity, security groups, env config, and logging.",
     },
     {
-      name: "GitHub Actions",
-      category: "Cloud & DevOps",
-      level: "Core",
-      experience: "4 yrs",
-      summary: "Automated lint, typecheck, test matrices, and preview deployments.",
+      name: "Kubernetes",
+      category: "Cloud & Observability",
+      level: "Proficient",
+      experience: "Projects",
+      summary:
+        "Deployments, Services, ConfigMaps, Secrets, and Horizontal Pod Autoscaling (HPA).",
+    },
+    {
+      name: "Prometheus & Grafana",
+      category: "Cloud & Observability",
+      level: "Proficient",
+      experience: "Projects",
+      summary:
+        "JVM, HTTP latency, HikariCP, and Kafka consumer lag dashboards with health alerting.",
     },
     {
       name: "OpenTelemetry",
-      category: "Cloud & DevOps",
+      category: "Cloud & Observability",
       level: "Familiar",
-      experience: "2 yrs",
-      summary: "Structured logs, distributed traces, and p95 latency dashboards.",
+      experience: "Projects",
+      summary:
+        "End-to-end distributed tracing with Jaeger and centralized Fluent Bit / Kibana logging.",
+    },
+    {
+      name: "CI/CD & Git",
+      category: "Cloud & Observability",
+      level: "Core",
+      experience: "Production",
+      summary:
+        "Git branching/release workflows, code reviews, Maven builds, and controlled deployments.",
     },
   ] satisfies SkillItem[],
 
   projects: [
     {
-      id: "pulse-telemetry",
-      title: "PulseTrace",
-      tagline: "Lightweight request tracing & p95 latency explorer for Node APIs",
+      id: "ott-streaming-platform",
+      title: "Scalable Distributed OTT Streaming Platform",
+      tagline:
+        "Netflix-inspired distributed microservices backend with search, HLS transcoding, CDN caching, hybrid recommendations, and observability",
       description:
-        "Built an OpenTelemetry-compatible trace collector and minimal web inspector designed for small engineering teams who want instant latency breakdowns without enterprise APM bloat.",
+        "Designed and developed a scalable video streaming backend using Java 17 and Spring Boot microservices supporting user authentication, content discovery, personalized profiles, watchlists, viewing history, playback management, and event-driven workflows.",
       highlights: [
-        "Ingests 12k+ spans/sec per instance with batched PostgreSQL writes",
-        "Sub-50ms flamegraph filtering built with React and virtualized timelines",
-        "Zero-dependency Node SDK (< 8KB gzipped) with automatic context propagation",
+        "Distributed Search (Elasticsearch + Kafka + Redis): Full-text search across 10,000+ movies, Kafka-driven async indexing (1,000+ events/min), completion & edge-ngram autocomplete (<100ms p95), 40–60% p95 latency reduction, and 60%+ Redis cache hit ratio.",
+        "Video Ingestion & Adaptive Bitrate Streaming: Spring Boot + MinIO S3-compatible storage with async FFmpeg transcoding (<3s upload API job acceptance) into 4 HLS renditions (360p, 480p, 720p, 1080p) and 99%+ segment delivery.",
+        "Nginx Edge CDN Simulation: Edge proxy_cache for .m3u8/.ts assets targeting 75%+ cache hit ratio, 60% origin traffic reduction, <30s cache staleness, 30% lower delivery latency, and 99.9% delivery under edge failover (JMeter/k6).",
+        "Hybrid Recommendation Engine: Combined popularity signals, Python/scikit-learn TF-IDF content similarity, and collaborative filtering (15–20% Precision@10 gain) powered by Kafka analytics (5,000+ events/min) and Redis-cached APIs (500+ req/s, <100ms p95).",
+        "Full Observability & Auto-Scaling: Prometheus, Grafana, Micrometer, OpenTelemetry/Jaeger tracing, Fluent Bit/Kibana logging, HikariCP & Kafka lag dashboards; tested at 1,000 VUs with k6 and Kubernetes HPA scaling (2–5 pods, 30–40% p95 API latency cut).",
       ],
-      tech: ["TypeScript", "Next.js", "PostgreSQL", "Go", "Tailwind CSS"],
-      year: "2026",
-      role: "Creator & Lead Engineer",
-      liveUrl: "https://example.com",
-      repoUrl: "https://github.com",
-    },
-    {
-      id: "schema-sync",
-      title: "DiffGuard",
-      tagline: "Zero-downtime PostgreSQL migration linter for GitHub Pull Requests",
-      description:
-        "CLI and GitHub Action that parses SQL migrations before merge, flagging table locks, unindexed foreign keys, and unsafe column drops directly in PR reviews.",
-      highlights: [
-        "Catches 14 classes of lock-inducing DDL statements in CI under 400ms",
-        "Generates safe expand-and-contract migration templates automatically",
-        "Adopted across 30+ internal and open-source backend repositories",
+      tech: [
+        "Java",
+        "Spring Boot",
+        "Spring Security",
+        "PostgreSQL",
+        "Redis",
+        "Apache Kafka",
+        "Elasticsearch",
+        "Docker",
+        "Kubernetes",
+        "Python",
+        "Prometheus & Grafana",
+        "OpenTelemetry",
       ],
-      tech: ["Go", "PostgreSQL", "SQL", "Docker", "GitHub Actions"],
       year: "2025",
-      role: "Core Author",
-      repoUrl: "https://github.com",
+      role: "Distributed Systems Architecture",
     },
     {
-      id: "canvas-kit",
-      title: "Monolith UI",
-      tagline: "Keyboard-first command palette & accessible design primitives",
+      id: "transaction-api",
+      title: "Transaction API | Rate Limiter | Core System",
+      tagline:
+        "Low-latency currency conversion, rate-limited financial reporting, and RBAC-secured core API",
       description:
-        "A minimalist React component suite focused on strict WAI-ARIA compliance, predictable keyboard navigation, and zero runtime CSS overhead.",
+        "Engineered a secured financial transaction and reporting system following SOLID principles and MVC architecture, combining Redis caching, MongoDB storage for volatile exchange rates, and Bucket4j rate limiting.",
       highlights: [
-        "100/100 Lighthouse Accessibility & Performance scores across demo suite",
-        "Composable primitives tested with Playwright keyboard & screen-reader flows",
-        "Dark and light tokens driven cleanly by CSS custom properties",
+        "Reduced currency conversion API response time from 500ms to 2ms using Redis caching.",
+        "Stored cached results in MongoDB for efficient handling of volatile currency conversion rates alongside MySQL persistence.",
+        "Secured every endpoint with Spring Security and JWT, enforcing client role and authority-based authorization.",
+        "Built a secured Financial Reporting API protected with Bucket4j rate limiting and documented with Swagger API.",
       ],
-      tech: ["TypeScript", "React", "Tailwind CSS", "Playwright"],
-      year: "2025",
-      role: "Maintainer",
-      liveUrl: "https://example.com",
-      repoUrl: "https://github.com",
-    },
-    {
-      id: "edge-cache-router",
-      title: "EdgeKV Router",
-      tagline: "Multi-region feature flag & rate-limit control plane",
-      description:
-        "Low-latency configuration service syncing rule updates to edge workers with Redis-backed sliding-window rate limits and instant rollback.",
-      highlights: [
-        "Reduced p99 flag evaluation overhead to under 2ms globally",
-        "Audit log stream with immutable snapshots for instant config rollback",
-        "Automated canary verification pipeline in GitHub Actions",
+      tech: [
+        "Java",
+        "Spring Boot",
+        "Spring Security",
+        "JPA / Hibernate",
+        "REST APIs",
+        "MySQL",
+        "Redis",
+        "MongoDB",
       ],
-      tech: ["TypeScript", "Node.js", "Redis", "AWS", "Docker"],
       year: "2024",
-      role: "Full-Stack Engineer",
-      repoUrl: "https://github.com",
+      role: "Backend Engineer",
+      repoUrl: "https://github.com/rajkumariris/TransactionApi",
     },
-  ] satisfies ProjectItem[],
+    {
+      id: "ecommerce-microservices",
+      title: "E-Commerce Application | Java, Microservices",
+      tagline:
+        "Scalable multi-microservice e-commerce backend with OAuth 2.0, Stripe/RazorPay payments, and monitoring",
+      description:
+        "Built a distributed e-commerce backend platform with multiple Spring Boot microservices, integrating payment gateways, Redis API caching, Kafka event communication, and Prometheus/Grafana observability on AWS.",
+      highlights: [
+        "Optimized API response time from ~120ms to 8ms by caching API responses with Redis.",
+        "Integrated Stripe and RazorPay payment gateways alongside OAuth 2.0 authentication for secure checkout flows.",
+        "Connected microservices via Apache Kafka, Spring Cloud, and containerized deployments with Docker.",
+        "Implemented system logging and monitoring using Prometheus, Grafana, and AWS.",
+      ],
+      tech: [
+        "Java",
+        "Spring Boot",
+        "JPA / Hibernate",
+        "REST APIs",
+        "Apache Kafka",
+        "Redis",
+        "Docker",
+        "AWS",
+        "Prometheus & Grafana",
+      ],
+      year: "2024",
+      role: "Backend Engineer",
+      repoUrl: "https://github.com/rajkumariris/industryProject",
+    },
+  ] as ProjectItem[],
 
   experience: [
     {
-      company: "Northstar Systems",
-      role: "Senior Software Engineer",
-      period: "2024 — Present",
-      location: "San Francisco, CA",
+      company: "Unvired",
+      role: "Software Engineer | Trade Capture Engine",
+      period: "Oct 2024 — Present",
+      location: "Bangalore, India",
       summary:
-        "Leading frontend architecture and core API reliability for a developer analytics platform serving 40k+ weekly active engineers.",
+        "Designing, building, and maintaining a financial Trade Capture Engine in Java and Spring Boot to capture, validate, persist, and asynchronously process trade transactions.",
       achievements: [
-        "Re-architected the query dashboard on Next.js App Router, cutting initial page load by 48%.",
-        "Introduced PostgreSQL read replicas and Redis query caching, reducing p95 API latency from 620ms to 110ms.",
-        "Mentored 4 engineers through code reviews, RFC design docs, and automated Playwright CI gates.",
+        "Developed RESTful MVC APIs for trade creation, modification, retrieval, and cancellation with comprehensive validations (product, counterparty, quantity, price, delivery date, duplicate trade, and user authorization checks).",
+        "Implemented Spring Security, JWT, OAuth2, and BCrypt for authentication, role-based access control (RBAC), and API security.",
+        "Designed PostgreSQL schemas and JPA/Hibernate entity mappings with pagination, sorting, optimized queries, optimistic locking, and database transactions to prevent concurrent updates.",
+        "Used Apache Kafka to publish and consume asynchronous trade lifecycle events, and integrated Redis caching for frequently accessed reference data.",
+        "Built centralized exception handling, request validation, logging, and standardized API responses, verified via JUnit/Mockito unit & integration tests and Postman API workflows.",
+        "Containerized services with Docker and deployed to AWS (RDS/SQL connectivity, security groups, environment variables, logging), supporting Git release workflows and production root-cause debugging.",
       ],
-      tech: ["TypeScript", "Next.js", "React", "PostgreSQL", "Redis", "AWS"],
-    },
-    {
-      company: "Kestrel Labs",
-      role: "Software Engineer",
-      period: "2022 — 2024",
-      location: "Remote",
-      summary:
-        "Built customer-facing billing workflows, webhook delivery pipelines, and internal observability tooling.",
-      achievements: [
-        "Designed an idempotent webhook dispatcher in Go & Node.js handling 2M+ monthly events with automatic backoff.",
-        "Built a type-safe design system in React and Tailwind CSS used across 3 product surfaces.",
-        "Containerized local development and CI test suites with Docker and GitHub Actions.",
+      tech: [
+        "Java",
+        "Spring Boot",
+        "Spring Security",
+        "PostgreSQL",
+        "JPA / Hibernate",
+        "Apache Kafka",
+        "Redis",
+        "Docker",
+        "AWS",
+        "JUnit & Mockito",
+        "REST APIs",
       ],
-      tech: ["TypeScript", "React", "Node.js", "Go", "Docker", "Tailwind CSS"],
-    },
-    {
-      company: "Beacon Digital",
-      role: "Junior Full-Stack Engineer",
-      period: "2021 — 2022",
-      location: "Seattle, WA",
-      summary:
-        "Developed full-stack web applications, REST APIs, and automated test suites for B2B SaaS clients.",
-      achievements: [
-        "Delivered responsive customer portals with TypeScript, React, and PostgreSQL.",
-        "Automated regression checks with Playwright, cutting manual QA cycles in half.",
-      ],
-      tech: ["TypeScript", "React", "Python", "SQL", "Playwright"],
     },
   ] satisfies ExperienceItem[],
+
+  achievements: [
+    {
+      title: "Data Structures & Algorithms",
+      detail:
+        "Solved DSA problems across platforms including LeetCode, building strong problem-solving intuition and algorithmic efficiency.",
+    },
+  ],
 };
