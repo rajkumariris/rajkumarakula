@@ -26,8 +26,8 @@ export function ProjectsSection({
 
   const filteredProjects = selectedSkill
     ? portfolioData.projects.filter((project) =>
-        project.tech.includes(selectedSkill)
-      )
+      project.tech.includes(selectedSkill)
+    )
     : portfolioData.projects;
 
   return (
@@ -80,11 +80,10 @@ export function ProjectsSection({
           {filteredProjects.map((project, index) => (
             <article
               key={project.id}
-              className={`group flex flex-col justify-between rounded-xl border border-border bg-surface p-6 transition-colors hover:border-foreground/25 ${
-                !selectedSkill && filteredProjects.length === 3 && index === 0
-                  ? "md:col-span-2"
-                  : ""
-              }`}
+              className={`group flex flex-col justify-between rounded-xl border border-border bg-surface p-6 transition-colors hover:border-foreground/25 ${!selectedSkill && filteredProjects.length === 3 && index === 0
+                ? "md:col-span-2"
+                : ""
+                }`}
             >
               <div>
                 <div className="flex items-center justify-between font-mono text-xs text-muted">
@@ -114,11 +113,10 @@ export function ProjectsSection({
                         onClick={() =>
                           onSelectSkill(active ? null : tech)
                         }
-                        className={`rounded-md border px-2 py-0.5 font-mono text-[11px] transition-colors ${
-                          active
-                            ? "border-accent/40 bg-accent-soft text-accent"
-                            : "border-border bg-surface-muted text-muted hover:text-foreground"
-                        }`}
+                        className={`rounded-md border px-2 py-0.5 font-mono text-[11px] transition-colors ${active
+                          ? "border-accent/40 bg-accent-soft text-accent"
+                          : "border-border bg-surface-muted text-muted hover:text-foreground"
+                          }`}
                       >
                         {tech}
                       </button>

@@ -87,11 +87,10 @@ export function SkillsSection({
                   isSelectedCategory ? "All" : group.category
                 )
               }
-              className={`group rounded-xl border p-4 text-left transition-colors ${
-                isSelectedCategory
-                  ? "border-accent/50 bg-accent-soft/40"
-                  : "border-border bg-surface hover:border-foreground/20"
-              }`}
+              className={`group rounded-xl border p-4 text-left transition-colors ${isSelectedCategory
+                ? "border-accent/50 bg-accent-soft/40"
+                : "border-border bg-surface hover:border-foreground/20"
+                }`}
             >
               <div className="flex items-center justify-between">
                 <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-border bg-background">
@@ -132,7 +131,7 @@ export function SkillsSection({
             category === "All"
               ? portfolioData.skills.length
               : portfolioData.skills.filter((s) => s.category === category)
-                  .length;
+                .length;
 
           return (
             <button
@@ -141,17 +140,15 @@ export function SkillsSection({
               role="tab"
               aria-selected={active}
               onClick={() => setActiveCategory(category)}
-              className={`inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors ${
-                active
-                  ? "border-foreground bg-foreground text-background"
-                  : "border-border bg-surface text-muted hover:border-foreground/25 hover:text-foreground"
-              }`}
+              className={`inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors ${active
+                ? "border-foreground bg-foreground text-background"
+                : "border-border bg-surface text-muted hover:border-foreground/25 hover:text-foreground"
+                }`}
             >
               <span>{category}</span>
               <span
-                className={`font-mono text-[11px] ${
-                  active ? "opacity-75" : "text-muted"
-                }`}
+                className={`font-mono text-[11px] ${active ? "opacity-75" : "text-muted"
+                  }`}
               >
                 {count}
               </span>
@@ -173,11 +170,10 @@ export function SkillsSection({
               onClick={() =>
                 onSelectSkill(isSelected ? null : skill.name)
               }
-              className={`flex flex-col justify-between rounded-xl border p-4 text-left transition-all ${
-                isSelected
-                  ? "border-accent bg-accent-soft/50 ring-1 ring-accent/30"
-                  : "border-border bg-surface hover:border-foreground/25"
-              }`}
+              className={`flex flex-col justify-between rounded-xl border p-4 text-left transition-all ${isSelected
+                ? "border-accent bg-accent-soft/50 ring-1 ring-accent/30"
+                : "border-border bg-surface hover:border-foreground/25"
+                }`}
             >
               <div>
                 <div className="flex items-start justify-between gap-2">
@@ -185,9 +181,8 @@ export function SkillsSection({
                     {skill.name}
                   </span>
                   <span
-                    className={`rounded-md border px-1.5 py-0.5 font-mono text-[10px] ${
-                      levelStyles[skill.level]
-                    }`}
+                    className={`rounded-md border px-1.5 py-0.5 font-mono text-[10px] ${levelStyles[skill.level]
+                      }`}
                   >
                     {skill.level}
                   </span>
